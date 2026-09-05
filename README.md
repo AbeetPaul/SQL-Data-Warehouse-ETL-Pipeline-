@@ -39,7 +39,7 @@ This project covers the complete data warehousing lifecycle:
 *  **Documentation** — Documenting the architecture, data models, datasets, and naming conventions.
 
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 | Tool                                    | Purpose                                               |
 | --------------------------------------- | ----------------------------------------------------- |
@@ -49,4 +49,7 @@ This project covers the complete data warehousing lifecycle:
 | **Git & GitHub**                        | Version control and project management                |
 | **CSV**                                 | Source datasets                                       |
 
----
+## Data Flow
+
+<img width="1087" height="530" alt="data_flow" src="https://github.com/user-attachments/assets/1ce8fb85-f669-4113-9206-fd3df0c18dab" />
+
